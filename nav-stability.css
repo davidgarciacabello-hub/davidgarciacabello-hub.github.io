@@ -105,36 +105,33 @@ body > header nav a:is([aria-current="page"], .activo):active {
     align-items: flex-start;
     flex-direction: column;
     justify-content: center;
-    gap: 17px;
+    gap: 7px;
   }
 
   body > header nav {
     box-sizing: border-box;
     display: flex;
+    flex-wrap: nowrap;
     width: 100%;
     max-width: 100%;
     flex: 0 0 auto;
-    flex-wrap: nowrap;
-    justify-content: space-between;
     gap: 0;
-    overflow-x: auto;
-    overflow-y: hidden;
-    white-space: nowrap;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
   }
 
-  body > header nav::-webkit-scrollbar {
-    display: none;
-  }
-
-  body > header nav a {
-    flex: 0 1 auto;
-    font-size: 9px;
-    white-space: nowrap;
-  }
-
+  body > header nav a,
   body > header nav a:is([aria-current="page"], .activo) {
-    font-size: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 0 auto;
+    min-height: 44px;
+    padding-inline: 2px;
+    font-size: 11px;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  body > header nav a:focus-visible {
+    outline-offset: -2px;
   }
 }

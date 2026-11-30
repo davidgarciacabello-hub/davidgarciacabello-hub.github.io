@@ -400,6 +400,14 @@
       }
     }
 
+    .project-image-panorama {
+      aspect-ratio: auto;
+    }
+
+    .project-image-panorama img {
+      height: auto;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
@@ -512,10 +520,12 @@
               href="proyectos.html"
               aria-label="Ver la galería de proyectos"
             >
-              <div class="project-image">
+              <div class="project-image project-image-panorama">
                 <img
                   src="images/via-lactea-lavanda-web.jpg"
                   alt="La Vía Láctea sobre los campos de lavanda"
+                  width="2800"
+                  height="1331"
                   loading="lazy"
                 >
               </div>
